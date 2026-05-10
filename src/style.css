@@ -1,0 +1,212 @@
+/*PAGINA DE LOGIN ----------------------------------------*/
+
+body {
+    height: 100hv;
+    font-family: 'Georgia', serif;
+    margin: 0; 
+    overflow-x: hidden;
+    
+}
+
+.container {
+    display:flex;
+    height: 100vh;
+}
+
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.box {
+    width: 80%;
+    max-width: 350px;
+    text-align: center;
+}
+
+form {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+
+h1 {
+    color: #ffffff;
+    font-size: 3em;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    margin-top: 20px;
+}
+
+
+button {
+    background-color: #1e88e5;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 1em;
+    text-transform: lowercase;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #875c36;
+    transform: scale(1.05);
+}
+
+.links {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.right {
+    flex: 1;
+    /*background: linear-gradient(135deg, #dfefff, #b3d9ff);*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+
+input {
+    padding: 10px;
+    margin: 8px;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #4b3a3a;
+    color: #fff;
+    font-size: 1em;
+    text-transform: lowercase;
+}
+
+
+
+a {
+    text-decoration: none;
+    color: #1e88e5;
+}
+
+/*
+
+ <footer>
+        <p>&copy; 2026 . Todos os direitos reservados.</p>
+        <address>
+            Contato: <a class="emaillink" href="mailto:@gmail.com">@gmail.com</a>
+        </address>
+    </footer>
+
+
+
+footer {
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+    text-align: center;
+    z-index: 1000;
+}
+*/
+
+.emaillink {
+    color: rgb(5, 194, 219);
+}
+
+
+/*================ PAGINA DE CRIAÇÃO DE CONTA =================*/
+
+.criacao-senha {
+    background-color: white;
+    color: black;
+}
+
+.email2 {
+    background-color: white;
+    color: black;
+}
+
+.bodyrec {
+    background-color: rgb(255, 255, 255);
+    background-size: cover;
+
+    font-family: 'Georgia', serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0; 
+    overflow-x: hidden;
+    padding: 10px;
+    
+}
+
+.container2 {      
+
+    width: 100%;
+    box-sizing: border-box;
+
+    background-position: center;    
+    background-repeat: no-repeat;       
+    position: relative;
+    max-width: 800px;
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);       
+    border: 5px solid rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    text-align: center;    
+    color: #fff;  
+}
+
+.white {
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        height: auto;
+        padding: 40px;
+    }
+
+    .right img {
+        width: 80%;
+    }
+}
