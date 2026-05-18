@@ -1,36 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Criação de Conta</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criação de Conta</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body class="bodyrec">
 
-    <header>
-        <nav><button class="voltar"><a href="login.html">voltar a página de login</a></button></nav>
-    </header>
 
-    <main class="container2">
-        <form action="/criar" method="POST">
-        
-        <label class="white" for="usuemail">EMAIL :</label>
+<main class="terminal-container">
 
-        <input type="email" id="usuemail" class="email2" name="email" autocomplete="off" readonly onfocus="this.removeAttribute('readonly'); this.value = this.value.toLowerCase()" 
-        oninput = "setTimeout(() => this.value = this.value.toLowerCase(),0)"
-        placeholder="exemplo@gmail.com"  
-        required>
+  <div class="terminal">
 
-        <br>
-        <label class="white" for="usuSenha">SENHA :</label>
-        <input type="password" id="usuSenha" class="criacao-senha" name="senha" placeholder="Informe sua nova senha" required>
+    <div class="terminal-header">
+      <span class="title">create_account</span>
+    </div>
 
-        <br>
-        <button id="salvar-dados" type="submit">Criar conta</button>
-        </form>
-    </main>
-    
+    <form class="terminal-body" action="/criar" method="POST">
+
+      <label>EMAIL</label>
+      <input type="email"
+             name="email"
+             placeholder="exemplo@gmail.com"
+             autocomplete="off"
+             required>
+
+      <label>SENHA</label>
+      <input type="password"
+             name="senha"
+             placeholder="digite sua senha"
+             required>
+
+      <button type="submit">executar [criar conta]</button>
+      <span>Já está logado? <a href="login.html">Realize o login</a></span>
+
+    </form>
+
+  </div>
+
+</main>
 
 </body>
 </html>

@@ -6,10 +6,14 @@ const path = require('path');
 const mysql = require('mysql2/promise');
 const app = express();
 const PORT = 3000;
+const dotenv = require('dotenv');
 
+require('dotenv').config();
+const porta = process.env.PORTA;
+console.log(`Aplicação rodando na ${porta}`);
 
 app.use(session({
-  secret: "barbearia_lopsz_secret",
+  secret: process.env.API_KEY,
   resave: false,
   saveUninitialized: true
 }));
@@ -25,10 +29,11 @@ app.use(express.static('src', {
 }));
 
 const db = mysql.createPool({
-    host: 'localhost',
-    user: 'root',
-    password: '1907200A-z',
-    database: 'KRYPTOVAULT'
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_DATABASE,
+    port: process.env.DB_PORT
 });
 
 app.post('/criar', async (req, res) => {

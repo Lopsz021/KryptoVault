@@ -18,7 +18,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: white;
+    background: black;
 }
 
 .box {
@@ -30,7 +30,8 @@ body {
 form {
     padding: 10px;
     border-radius: 8px;
-    border: 1px solid #ccc;
+    
+    background-color: black;
 }
 
 
@@ -39,7 +40,6 @@ h1 {
     color: #ffffff;
     font-size: 3em;
     text-transform: uppercase;
-    letter-spacing: 4px;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
     margin-top: 20px;
 }
@@ -76,6 +76,30 @@ button:hover {
     justify-content: center;
     align-items: center;
     background-color: #000;
+
+    position: relative;
+}
+
+.img-fundo {
+    width: 700px;
+    max-width: 90%;
+
+    top: 10%;
+
+    position: relative;
+    z-index: 1;
+}
+
+.img-topo {
+    position: absolute;
+    width: 220px;
+    z-index: 2;
+
+    top: 30%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
 }
 
 
@@ -86,12 +110,15 @@ input {
     max-width: 300px;
     border: 1px solid #ccc;
     border-radius: 5px;
-    background-color: #4b3a3a;
+    background-color: #fff;
     color: #fff;
     font-size: 1em;
     text-transform: lowercase;
 }
 
+label {
+    color: white;
+}
 
 
 a {
@@ -129,52 +156,76 @@ footer {
 
 /*================ PAGINA DE CRIAÇÃO DE CONTA =================*/
 
-.criacao-senha {
-    background-color: white;
-    color: black;
-}
-
-.email2 {
-    background-color: white;
-    color: black;
-}
-
 .bodyrec {
-    background-color: rgb(255, 255, 255);
-    background-size: cover;
-
-    font-family: 'Georgia', serif;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    margin: 0; 
-    overflow-x: hidden;
-    padding: 10px;
-    
+  margin: 0;
+  background: #000;
+  font-family: monospace;
+  color: #ffffff;
 }
 
-.container2 {      
-
-    width: 100%;
-    box-sizing: border-box;
-
-    background-position: center;    
-    background-repeat: no-repeat;       
-    position: relative;
-    max-width: 800px;
-    padding: 20px;
-    border-radius: 20px;
-    backdrop-filter: blur(15px);       
-    border: 5px solid rgba(0, 0, 0, 0.3);
-    overflow: hidden;
-    text-align: center;    
-    color: #fff;  
+.terminal-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
-.white {
-    color: black;
+.terminal {
+  width: 500px;
+  border: 3px solid #fff;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.terminal-header {
+  background: transparent;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.title {
+  margin-left: 10px;
+  font-size: 12px;
+  color: #fff;
+}
+
+.terminal-body {
+  background: #000;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.terminal-body label {
+  color: #ffffff;
+}
+
+.terminal-body input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #ffffff;
+  color: #ffffff;
+  outline: none;
+  padding: 5px;
+}
+
+.terminal-body button {
+  margin-top: 10px;
+  background: #ffffff;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
 }
 
 
